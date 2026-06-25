@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIME URBANO</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="PaginaAU.css">
+</head>
+<body>
+
+    <div class="top-banner">
+        <div class="shipping">
+            ENVÍOS GRATIS EN 48 HORAS A PARTIR DE 75€
+        </div>
+        <div class="contact">
+            <i class="fa-regular fa-envelope"></i>
+            <span>¿Problemas con tu pedido?</span>
+            <span>hola@animeurbano.com</span>
+            <span>Instagram: @animeurbano</span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <h1>ANIME URBANO</h1>
+        </div>
+
+        <div class="header-right">
+            <div class="search-box">
+                <input type="text" placeholder="Buscar...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <nav class="navbar">
+                <a href="#">NOVEDADES</a>
+                <a href="#">Rebajas</a>
+                <a href="#">Peluches</a>
+            
+                <div class="dropdown">
+                    <a href="#" class="dropdown-toggle">Camisetas <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Oversize</a></li>
+                        <li><a href="#">Anime Retro</a></li>
+                        <li><a href="#">Camisetas Manga</a></li>
+                    </ul>
+                </div>
+
+                <a href="#contacto">Contacto</a>
+                <a href="#sobre">Sobre mí</a>
+            </nav>
+        </div>
+
+        <div class="icons">
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+            <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <div class="category-bar">
+        <div class="category-btn">
+            <span>Por el amor al anime</span>
+        </div>
+    </div>
+
+    <!-- SECCIÓN CONSIGUE EL MERCH -->
+    <section class="merch-section">
+        <div class="merch-container">
+            <div class="merch-content">
+                <h2>TU TIENDA DE ANIME Y MANGA PREFERIDA</h2>
+                <h2 class="merch-title">CONSIGUE EL MERCH</h2>
+                <h3 class="merch-subtitle">DE TUS PERSONAJES</h3>
+                <h3 class="merch-subtitle">FAVORITOS</h3>
+                <p class="merch-description">
+                    Camisetas, sudaderas, figuras y más de los animes más populares. <br>
+                    ¡Bienvenido a Anime Urban.es el paraíso para los verdaderos fans del anime y el manga!  <br>
+                    Si eres un auténtico Otaku en esta página podrás encontrar ropa anime que está a la moda. 
+                    Inspirado en tus animes favoritos como Naruto, Dragon Ball, One Piece, etc. 
+                </p>
+                <button class="merch-btn">
+                    COMPRA YA <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="merch-image">
+                <img src="imagenes/personaje.jpg" alt="Personaje Anime">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN NUEVA COLECCIÓN -->
+    <!-- ========================================== -->
+    <section class="nueva-coleccion">
+        <h2 class="section-title">🛍️ NUEVA COLECCIÓN</h2>
+        <div class="products-container">
+            
+            <!-- CAMISETA -->
+            <div class="producto">
+                <img src="https://i.etsystatic.com/17757261/r/il/5bd4e5/5440099391/il_1080xN.5440099391_bzrs.jpg" alt="Camiseta Urbana">
+                <p class="descripcion">Camiseta Urbana</p>
+                <p class="precio">19.99€</p>
+                <button class="add-to-cart-btn" data-id="15" data-name="Camiseta Urbana" data-price="19.99" data-image="https://i.etsystatic.com/17757261/r/il/5bd4e5/5440099391/il_1080xN.5440099391_bzrs.jpg">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- GORRO -->
+            <div class="producto">
+                <img src="https://nosoiotaku.com/cdn/shop/files/gorroakatsuki.png?v=1716425757" alt="Gorro Negro">
+                <p class="descripcion">Gorro Negro</p>
+                <p class="precio">12.99€</p>
+                <button class="add-to-cart-btn" data-id="16" data-name="Gorro Negro" data-price="12.99" data-image="https://nosoiotaku.com/cdn/shop/files/gorroakatsuki.png?v=1716425757">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- PANTALÓN -->
+            <div class="producto">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_683084-MLM83474978097_042025-F.webp" alt="Pantalón">
+                <p class="descripcion">Pantalón</p>
+                <p class="precio">39.99€</p>
+                <button class="add-to-cart-btn" data-id="17" data-name="Pantalón" data-price="39.99" data-image="https://http2.mlstatic.com/D_NQ_NP_2X_683084-MLM83474978097_042025-F.webp">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- CAZADORA -->
+            <div class="producto">
+                <img src="https://www.jacketsexpert.com/wp-content/uploads/2020/11/hokage-jacket.jpg" alt="Cazadora">
+                <p class="descripcion">Cazadora</p>
+                <p class="precio">50.99€</p>
+                <button class="add-to-cart-btn" data-id="18" data-name="Cazadora" data-price="50.99" data-image="https://www.jacketsexpert.com/wp-content/uploads/2020/11/hokage-jacket.jpg">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- GAFAS -->
+            <div class="producto">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_914235-MLB77241666511_062024-O.webp" alt="Gafas Pikachu">
+                <p class="descripcion">Gafas Pikachu</p>
+                <p class="precio">19.99€</p>
+                <button class="add-to-cart-btn" data-id="19" data-name="Gafas Pikachu" data-price="19.99" data-image="https://http2.mlstatic.com/D_NQ_NP_914235-MLB77241666511_062024-O.webp">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- PARAGUAS -->
+            <div class="producto">
+                <img src="https://www.espadasyorodetoledo.com/wp-content/uploads/2025/06/S0317.png" alt="Paraguas">
+                <p class="descripcion">Paraguas</p>
+                <p class="precio">49.99€</p>
+                <button class="add-to-cart-btn" data-id="20" data-name="Paraguas" data-price="49.99" data-image="https://www.espadasyorodetoledo.com/wp-content/uploads/2025/06/S0317.png">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN PRODUCTOS DESTACADOS -->
+    <!-- ========================================== -->
+    <section class="featured-section">
+        <h2 class="featured-title">🔥 PRODUCTOS DESTACADOS</h2>
+        <div class="featured-container" id="featured-container">
+            <!-- Producto 1 -->
+            <div class="featured-card" data-id="11" data-name="Peluche Anya" data-price="23.80" data-image="imagenes/images.jfif">
+                <div class="featured-image">
+                    <img src="imagenes/images.jfif" alt="Peluche Anya">
+                </div>
+                <h3 class="featured-product-name">Peluche Anya</h3>
+                <p class="featured-price">23.80€</p>
+                <button class="featured-add-btn">🛒 Añadir al carrito</button>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="featured-card" data-id="12" data-name="Camiseta One Piece" data-price="24.99" data-image="imagenes/camiseta.jfif">
+                <div class="featured-image">
+                    <img src="imagenes/camiseta.jfif" alt="Camiseta One Piece">
+                </div>
+                <h3 class="featured-product-name">Camiseta One Piece</h3>
+                <p class="featured-price">24.99€</p>
+                <button class="featured-add-btn">🛒 Añadir al carrito</button>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="featured-card" data-id="13" data-name="Sudadera Chainsaw Man" data-price="59.99" data-image="imagenes/sudadera.jpg">
+                <div class="featured-image">
+                    <img src="imagenes/sudadera.jpg" alt="Sudadera Chainsaw Man">
+                </div>
+                <h3 class="featured-product-name">Sudadera Chainsaw Man</h3>
+                <p class="featured-price">59.99€</p>
+                <button class="featured-add-btn">🛒 Añadir al carrito</button>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="featured-card" data-id="14" data-name="Funko Pop One Piece" data-price="19.99" data-image="imagenes/funkopop.jfif">
+                <div class="featured-image">
+                    <img src="imagenes/funkopop.jfif" alt="Funko Pop One Piece">
+                </div>
+                <h3 class="featured-product-name">Funko Pop One Piece</h3>
+                <p class="featured-price">19.99€</p>
+                <button class="featured-add-btn">🛒 Añadir al carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN SOBRE MÍ -->
+    <!-- ========================================== -->
+    <section id="sobre" class="sobre-section">
+        <div class="sobre-container">
+            <h2 class="section-title">🌟 SOBRE MÍ</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>
+                        Somos una empresa enfocada en la confección de ropa usando 
+                        <strong>materiales de primera calidad</strong>. 
+                        Buscamos innovar el estilo urbano mezclando la 
+                        <span class="highlight-text">moda anime</span> con la 
+                        <span class="highlight-text">moda Oversize</span>.
+                    </p>
+                    <p>
+                        Cada prenda está diseñada con pasión por el anime y el manga, 
+                        pensada para que puedas expresar tu amor por tus series favoritas 
+                        con estilo y comodidad.
+                    </p>
+                    <div class="sobre-features">
+                        <div class="sobre-feature">
+                            <i class="fa-solid fa-palette"></i>
+                            <span>Diseños Únicos</span>
+                        </div>
+                        <div class="sobre-feature">
+                            <i class="fa-solid fa-star"></i>
+                            <span>Calidad Premium</span>
+                        </div>
+                        <div class="sobre-feature">
+                            <i class="fa-solid fa-heart"></i>
+                            <span>Hecho con Amor</span>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-quote-right quote-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN CONTACTO -->
+    <!-- ========================================== -->
+    <section id="contacto" class="contacto-section">
+        <div class="contacto-container">
+            <h2 class="section-title">📩 CONTACTO</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="contacto-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>AnimeUrban@gmail.com</span>
+                    </div>
+                    <div class="contacto-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+34 123 456 789</span>
+                    </div>
+                    <div class="contacto-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Madrid, España</span>
+                    </div>
+                    <div class="contacto-social">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <form class="contacto-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    </div>
+
+                    <button type="submit" class="contacto-btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Enviar mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FOOTER -->
+    <!-- ========================================== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2024 ANIME URBANO - Todos los derechos reservados</p>
+            <div class="footer-links">
+                <a href="#">Política de privacidad</a>
+                <a href="#">Términos y condiciones</a>
+                <a href="#">Envíos y devoluciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="PaginaAU.js"></script>
+</body>
+</html>
